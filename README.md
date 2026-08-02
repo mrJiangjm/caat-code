@@ -25,7 +25,6 @@ CAAT can be integrated with Transformer-based policy backbones without modifying
 
 ## Project Links
 
-- **Project repository:** [https://github.com/mrJiangjm/caat](https://github.com/mrJiangjm/caat)
 - **Paper:** Coming soon
 - **Project page:** [https://mrjiangjm.github.io/caat/](https://mrjiangjm.github.io/caat/)
 
