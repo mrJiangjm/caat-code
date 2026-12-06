@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Model weights and generated outputs
+*.pt
+*.pth
+*.ckpt
+outputs/
+runs/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
